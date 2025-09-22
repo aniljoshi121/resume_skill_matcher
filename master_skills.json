@@ -1,0 +1,9 @@
+{
+  "python": ["py", "python3","python"],
+  "react": ["reactjs", "react.js","react"],
+  "machine learning": ["ml", "scikit-learn", "sklearn","machine learning"],
+  "c++": ["c++"],
+  ".net": [".net core", "dotnet"],
+  "node.js": ["nodejs", "node"],
+  "java":["javascript","java"]
+}
